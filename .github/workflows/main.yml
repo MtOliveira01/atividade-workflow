@@ -1,0 +1,15 @@
+name: Meu Primeiro Workflow
+
+on:
+  push:
+
+jobs:
+  exemplo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+
+      - name: Exibir mensagem
+        run: echo "Olá, workflow funcionando!"
